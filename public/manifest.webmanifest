@@ -1,0 +1,33 @@
+{
+  "name": "电商选品与利润测算工作台",
+  "short_name": "选品利润台",
+  "description": "本地优先、无需服务器的电商选品评分、利润测算、反向定价、广告投产与跨境成本分析 PWA 工作台。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F2F3F5",
+  "theme_color": "#0F4C81",
+  "lang": "zh-CN",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
